@@ -101,7 +101,7 @@
               </a>
               <a href="https://linkedin.com/in/nethra-rajendran-83036330a" target="_blank" rel="noopener noreferrer" class="social-chip" title="LinkedIn Profile">
                 <i data-lucide="linkedin"></i>
-                <span>linkedin.com/in/nethra-rajendran</span>
+                <span>linkedin.com/in/nethra-rajendran-83036330a</span>
               </a>
               <a href="mailto:nethrar368@gmail.com" class="social-chip" title="Email Nethra">
                 <i data-lucide="mail"></i>
@@ -137,9 +137,9 @@
             <div class="metric-sub">ICISC & STPEC 2025 (Published)</div>
           </div>
           <div class="metric-card">
-            <div class="metric-num">60%</div>
-            <div class="metric-label">Faster AI Answers</div>
-            <div class="metric-sub">12 s to under 5 s at IT Trident</div>
+            <div class="metric-num">55/56</div>
+            <div class="metric-label">Deadlines Read Right</div>
+            <div class="metric-sub">Noticed, on 232 unseen notices</div>
           </div>
           <div class="metric-card">
             <div class="metric-num">8.3</div>
@@ -157,7 +157,7 @@
         <div class="section-header">
           <span class="section-tag">Background</span>
           <h2 class="section-title">About Me</h2>
-          <p class="section-subtitle">Bridging theoretical machine learning with robust, low-latency software engineering.</p>
+          <p class="section-subtitle">Bridging theoretical machine learning with robust software engineering.</p>
         </div>
 
         <div class="about-grid">
@@ -166,7 +166,7 @@
               I am a Computer Science & Engineering (AI) student based in Coimbatore, India. My focus is on computer vision, deep learning architectures, and backend services that solve real problems.
             </p>
             <p>
-              During my software development internship at <strong>IT Trident</strong>, I owned 4 FastAPI microservices, built a hybrid search pipeline on Qdrant that raised top-5 relevance 25% on a 200-question evaluation set, and cut response time 60% with async retrieval and streamed answers. Previously at <strong>NX Web</strong>, I integrated ML inference modules behind clean Flask endpoints and optimized database performance.
+              During my software development internship at <strong>IT Trident</strong>, I built a document question-answering app: its FastAPI backend, its hybrid search on Qdrant, and a tool that scores each answer for groundedness and hallucination risk. When replies were taking 8 to 12 seconds, I traced it to a reranking model that was reloading on every request and fixed it. Before that, at <strong>NX Web</strong>, I helped build a full-stack enterprise application for Roots Industries and connected machine learning models through Flask services.
             </p>
             <div class="about-highlights">
               <div class="highlight-item">
@@ -179,8 +179,8 @@
               <div class="highlight-item">
                 <div class="highlight-icon"><i data-lucide="server"></i></div>
                 <div>
-                  <h4>Backend & Microservices</h4>
-                  <p>FastAPI, Flask, AsyncIO, SSE streaming, Docker containerization, REST API contracts, and database query optimization.</p>
+                  <h4>Backend & APIs</h4>
+                  <p>FastAPI, Flask, AsyncIO, SSE streaming, REST APIs, JWT login, and PostgreSQL with triggers and stored procedures.</p>
                 </div>
               </div>
               <div class="highlight-item">
@@ -261,13 +261,13 @@
           <div class="skill-group-card">
             <div class="skill-card-header">
               <div class="skill-icon-wrap"><i data-lucide="layers"></i></div>
-              <h3>Backend & Microservices</h3>
+              <h3>Backend & APIs</h3>
             </div>
             <div class="skill-tags">
               <span class="skill-tag">FastAPI</span>
               <span class="skill-tag">Flask</span>
               <span class="skill-tag">RESTful APIs</span>
-              <span class="skill-tag">Microservices</span>
+              <span class="skill-tag">JWT Authentication</span>
               <span class="skill-tag">AsyncIO</span>
               <span class="skill-tag">Server-Sent Events (SSE)</span>
               <span class="skill-tag">Request Tracing</span>
@@ -348,7 +348,7 @@
         <div class="section-header">
           <span class="section-tag">Career</span>
           <h2 class="section-title">Work Experience</h2>
-          <p class="section-subtitle">Real-world production engineering across backend microservices and applied ML services.</p>
+          <p class="section-subtitle">Backend and applied AI work from two software internships.</p>
         </div>
 
         <div class="timeline">
@@ -367,19 +367,19 @@
               <ul class="timeline-bullets">
                 <li>
                   <i data-lucide="chevron-right"></i>
-                  <span>Architected and deployed <strong>4 FastAPI microservices</strong> exposing structured REST API contracts consumed by a TypeScript & Next.js client.</span>
+                  <span>Built the <strong>FastAPI backend and REST APIs</strong> of a document question-answering app, used by a TypeScript & Next.js client.</span>
                 </li>
                 <li>
                   <i data-lucide="chevron-right"></i>
-                  <span>Implemented an asynchronous <strong>hybrid retrieval pipeline</strong> combining dense and sparse embeddings with Reciprocal Rank Fusion (RRF) and CrossEncoder on <strong>Qdrant vector database</strong>, raising top-5 relevance 25% on a 200-question evaluation set.</span>
+                  <span>Built its <strong>Retrieval-Augmented Generation (RAG) search</strong> on the <strong>Qdrant vector database</strong>: dense and sparse embeddings, Reciprocal Rank Fusion (RRF) and CrossEncoder reranking, with sources shown for each answer.</span>
                 </li>
                 <li>
                   <i data-lucide="chevron-right"></i>
-                  <span>Built <strong>Server-Sent Events (SSE) streaming</strong> and asynchronous retrieval, cutting end-to-end latency 60%, from 12 s to under 5 s.</span>
+                  <span>Traced 8 to 12 second replies to a reranking model that was <strong>reloading on every request</strong>, and fixed it by loading the model once. Streamed answers over <strong>Server-Sent Events (SSE)</strong>.</span>
                 </li>
                 <li>
                   <i data-lucide="chevron-right"></i>
-                  <span>Implemented structured logging, request tracing, and input validation to isolate cross-service failures; actively participated in PR reviews and mentorship.</span>
+                  <span>Built an <strong>experiment tool</strong> that runs one question through several model settings side by side and scores each answer for groundedness, completeness, hallucination risk and response time.</span>
                 </li>
               </ul>
 
@@ -389,7 +389,8 @@
                 <span class="tech-pill">Next.js</span>
                 <span class="tech-pill">TypeScript</span>
                 <span class="tech-pill">SSE Streaming</span>
-                <span class="tech-pill">Docker</span>
+                <span class="tech-pill">LangChain</span>
+                <a href="https://github.com/Nethra-R368/RAG-chatbot" target="_blank" rel="noopener noreferrer" class="tech-pill">Code on GitHub</a>
               </div>
             </div>
           </div>
@@ -403,21 +404,21 @@
                   <h3 class="role-title">Software Development Intern</h3>
                   <div class="company-name">NX Web</div>
                 </div>
-                <div class="timeline-badge">May 2025 — July 2025</div>
+                <div class="timeline-badge">May 2025</div>
               </div>
 
               <ul class="timeline-bullets">
                 <li>
                   <i data-lucide="chevron-right"></i>
-                  <span>Developed modular <strong>Flask backend services</strong> integrated with responsive frontend components, managing the request lifecycle across UI, API, and database layers.</span>
+                  <span>Helped build a <strong>full-stack enterprise application</strong> for Roots Industries, working on the interface and the backend APIs with the development team.</span>
                 </li>
                 <li>
                   <i data-lucide="chevron-right"></i>
-                  <span>Encapsulated <strong>machine learning inference workflows</strong> behind clean REST service interfaces to guarantee stable, predictable client-facing execution.</span>
+                  <span>Built <strong>Flask backend services</strong> and connected machine learning models to the web app.</span>
                 </li>
                 <li>
                   <i data-lucide="chevron-right"></i>
-                  <span>Debugged issues across production codebases, resolved database query bottlenecks, and collaborated within an Agile workflow using Git/GitHub.</span>
+                  <span>Debugged issues, profiled performance, and worked in an Agile team using Git/GitHub.</span>
                 </li>
               </ul>
 
@@ -426,7 +427,7 @@
                 <span class="tech-pill">Python</span>
                 <span class="tech-pill">REST APIs</span>
                 <span class="tech-pill">ML Inference</span>
-                <span class="tech-pill">SQL Optimization</span>
+                <span class="tech-pill">Full-Stack</span>
                 <span class="tech-pill">Git / Agile</span>
               </div>
             </div>
@@ -802,7 +803,7 @@
             <div class="award-icon"><i data-lucide="flag"></i></div>
             <div class="award-info">
               <h3>Smart India Hackathon 2025 &bull; Team Lead</h3>
-              <p>Led a national-level SIH engineering team; spearheaded the architectural design, algorithmic pipeline, and full-stack deployment.</p>
+              <p>Led our team through Amrita's internal selection round.</p>
             </div>
           </div>
 
@@ -852,7 +853,7 @@
                 <div class="contact-icon"><i data-lucide="linkedin"></i></div>
                 <div>
                   <div class="contact-label">LinkedIn</div>
-                  <div class="contact-val">linkedin.com/in/nethra-rajendran</div>
+                  <div class="contact-val">linkedin.com/in/nethra-rajendran-83036330a</div>
                 </div>
               </a>
 

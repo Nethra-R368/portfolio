@@ -904,7 +904,8 @@ body.light-theme .moon-icon { display: block; }
   color: var(--text-primary);
 }
 
-.timeline-bullets li i {
+.timeline-bullets li i,
+.timeline-bullets li svg {
   width: 16px;
   height: 16px;
   color: var(--accent-primary);
